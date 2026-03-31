@@ -79,7 +79,7 @@ def write_str(s):
 
 def build_stts(durations):
     """Sample-to-Time box: list of sample durations."""
-    # Compress consecutive identical durations
+    # Run-length encode consecutive identical durations
     runs = []
     for d in durations:
         if runs and runs[-1][1] == d:
